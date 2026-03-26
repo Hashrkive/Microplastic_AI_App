@@ -1,15 +1,12 @@
-from flask import Flask, request, jsonify, send_from_directory
-from ultralytics import YOLO
-from classifier.model import classify_particle
-import cv2
-import os
-import sys
-sys.path.append(os.path.join(os.path.dirname(__file__), '..'))
-from classifier.classify import classify_particle
 import sys
 import os
 
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
+#sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
+
+#from flask import Flask, request, jsonify, send_from_directory
+#from ultralytics import YOLO
+import cv2
+from classifier.model import classify_particle
 app = Flask(__name__)
 
 # 🔥 VERY IMPORTANT: Enable CORS (frontend needs this)
@@ -118,4 +115,4 @@ def detect():
 
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(host="0.0.0.0", port=10000)
