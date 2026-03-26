@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['Other', 'translucent', 'white']
+
+roboflow:
+  workspace: ujjwals-workspace-zn4qo
+  project: color-microplastic-6bubc
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ujjwals-workspace-zn4qo/color-microplastic-6bubc/dataset/1
